@@ -1,0 +1,107 @@
+{
+  "lab_blogs": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/blog",
+      "rss": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/research",
+      "rss": null
+    },
+    {
+      "name": "DeepMind",
+      "url": "https://deepmind.google/discover/blog/",
+      "rss": null
+    },
+    {
+      "name": "Meta AI",
+      "url": "https://ai.meta.com/blog/",
+      "rss": null
+    },
+    {
+      "name": "Google AI",
+      "url": "https://blog.google/technology/ai/",
+      "rss": "https://blog.google/technology/ai/rss/"
+    },
+    {
+      "name": "Microsoft Research",
+      "url": "https://www.microsoft.com/en-us/research/blog/",
+      "rss": "https://www.microsoft.com/en-us/research/feed/"
+    },
+    {
+      "name": "NVIDIA AI",
+      "url": "https://blogs.nvidia.com/blog/category/deep-learning/",
+      "rss": null
+    }
+  ],
+  "rss_feeds": [
+    {
+      "name": "Papers With Code",
+      "url": "https://paperswithcode.com/latest",
+      "rss": "https://paperswithcode.com/rss"
+    },
+    {
+      "name": "Import AI",
+      "url": "https://importai.substack.com",
+      "rss": "https://importai.substack.com/feed"
+    },
+    {
+      "name": "The Gradient",
+      "url": "https://thegradient.pub",
+      "rss": "https://thegradient.pub/rss/"
+    },
+    {
+      "name": "BAIR Blog",
+      "url": "https://bair.berkeley.edu/blog/",
+      "rss": "https://bair.berkeley.edu/blog/feed.xml"
+    },
+    {
+      "name": "Distill",
+      "url": "https://distill.pub",
+      "rss": "https://distill.pub/rss.xml"
+    },
+    {
+      "name": "Machine Learning Mastery",
+      "url": "https://machinelearningmastery.com/blog/",
+      "rss": "https://machinelearningmastery.com/feed/"
+    },
+    {
+      "name": "Towards Data Science",
+      "url": "https://towardsdatascience.com",
+      "rss": "https://towardsdatascience.com/feed"
+    },
+    {
+      "name": "AI Alignment Forum",
+      "url": "https://www.alignmentforum.org",
+      "rss": "https://www.alignmentforum.org/feed.xml"
+    },
+    {
+      "name": "LessWrong AI",
+      "url": "https://www.lesswrong.com/tag/ai",
+      "rss": "https://www.lesswrong.com/feed.xml?view=tagpage&tagId=sYm3HiWoABvGDYPy4"
+    }
+  ],
+  "github_repos": [
+    {"owner": "openai", "repo": "openai-python"},
+    {"owner": "openai", "repo": "whisper"},
+    {"owner": "openai", "repo": "CLIP"},
+    {"owner": "anthropics", "repo": "anthropic-sdk-python"},
+    {"owner": "huggingface", "repo": "transformers"},
+    {"owner": "huggingface", "repo": "diffusers"},
+    {"owner": "huggingface", "repo": "datasets"},
+    {"owner": "huggingface", "repo": "peft"},
+    {"owner": "pytorch", "repo": "pytorch"},
+    {"owner": "facebookresearch", "repo": "llama"},
+    {"owner": "facebookresearch", "repo": "segment-anything"},
+    {"owner": "google", "repo": "jax"},
+    {"owner": "langchain-ai", "repo": "langchain"},
+    {"owner": "microsoft", "repo": "DeepSpeed"},
+    {"owner": "NVIDIA", "repo": "NeMo"},
+    {"owner": "ggerganov", "repo": "llama.cpp"},
+    {"owner": "ollama", "repo": "ollama"},
+    {"owner": "vllm-project", "repo": "vllm"},
+    {"owner": "run-llama", "repo": "llama_index"}
+  ]
+}

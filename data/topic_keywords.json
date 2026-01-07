@@ -1,0 +1,152 @@
+{
+  "categories": {
+    "language_models": [
+      "large language model",
+      "llm",
+      "transformer",
+      "attention mechanism",
+      "gpt",
+      "claude",
+      "llama",
+      "mistral",
+      "gemini",
+      "palm",
+      "language model",
+      "autoregressive"
+    ],
+    "training": [
+      "pre-training",
+      "fine-tuning",
+      "instruction tuning",
+      "rlhf",
+      "dpo",
+      "direct preference optimization",
+      "ppo",
+      "reinforcement learning from human feedback",
+      "constitutional ai",
+      "lora",
+      "qlora",
+      "adapter",
+      "parameter efficient"
+    ],
+    "reasoning": [
+      "chain of thought",
+      "reasoning",
+      "step by step",
+      "in-context learning",
+      "few-shot",
+      "zero-shot",
+      "prompt engineering",
+      "prompting",
+      "emergent abilities",
+      "emergent capabilities"
+    ],
+    "multimodal": [
+      "multimodal",
+      "vision language",
+      "vlm",
+      "image generation",
+      "diffusion model",
+      "stable diffusion",
+      "dall-e",
+      "midjourney",
+      "text-to-image",
+      "image-to-text",
+      "video generation",
+      "sora"
+    ],
+    "safety_alignment": [
+      "alignment",
+      "safety",
+      "jailbreak",
+      "red team",
+      "adversarial",
+      "harmful",
+      "toxicity",
+      "bias",
+      "fairness",
+      "robustness",
+      "interpretability",
+      "mechanistic interpretability",
+      "explainability"
+    ],
+    "agents": [
+      "agent",
+      "tool use",
+      "function calling",
+      "autonomous",
+      "planning",
+      "reasoning agent",
+      "agentic",
+      "multi-agent"
+    ],
+    "retrieval": [
+      "rag",
+      "retrieval augmented",
+      "embedding",
+      "vector database",
+      "semantic search",
+      "knowledge base",
+      "retrieval"
+    ],
+    "efficiency": [
+      "quantization",
+      "distillation",
+      "pruning",
+      "compression",
+      "efficient",
+      "inference optimization",
+      "speculative decoding",
+      "flash attention"
+    ],
+    "scaling": [
+      "scaling laws",
+      "compute optimal",
+      "chinchilla",
+      "emergence",
+      "scaling",
+      "billion parameters",
+      "trillion"
+    ],
+    "data": [
+      "synthetic data",
+      "data augmentation",
+      "data quality",
+      "data curation",
+      "training data",
+      "benchmark",
+      "evaluation",
+      "leaderboard"
+    ],
+    "applications": [
+      "code generation",
+      "copilot",
+      "coding assistant",
+      "chatbot",
+      "conversational ai",
+      "question answering",
+      "summarization",
+      "translation"
+    ]
+  },
+  "priority_keywords": [
+    "breakthrough",
+    "state-of-the-art",
+    "sota",
+    "novel",
+    "first",
+    "outperform",
+    "significant improvement",
+    "new benchmark",
+    "open source",
+    "released"
+  ],
+  "arxiv_categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.NE",
+    "stat.ML"
+  ]
+}

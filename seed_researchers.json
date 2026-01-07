@@ -1,0 +1,174 @@
+{
+  "metadata": {
+    "description": "Seed list of AI researchers for the influence ranking system",
+    "last_updated": "2025-01-06",
+    "notes": "This is a starting point - the system should discover new researchers through citations and social graph expansion"
+  },
+  "researchers": [
+    {
+      "category": "anthropic",
+      "people": [
+        {"name": "Dario Amodei", "twitter": "DarioAmodei", "semantic_scholar_id": null},
+        {"name": "Daniela Amodei", "twitter": null, "semantic_scholar_id": null},
+        {"name": "Chris Olah", "twitter": "ch402", "semantic_scholar_id": "2503658"},
+        {"name": "Tom Brown", "twitter": "tombbrown", "semantic_scholar_id": null},
+        {"name": "Sam McCandlish", "twitter": "sam_mccandlish", "semantic_scholar_id": null},
+        {"name": "Jared Kaplan", "twitter": "jabornik", "semantic_scholar_id": null},
+        {"name": "Jack Clark", "twitter": "jackclarkSF", "semantic_scholar_id": null},
+        {"name": "Amanda Askell", "twitter": "AmandaAskell", "semantic_scholar_id": null},
+        {"name": "Jan Leike", "twitter": "janleike", "semantic_scholar_id": null}
+      ]
+    },
+    {
+      "category": "openai",
+      "people": [
+        {"name": "Ilya Sutskever", "twitter": "iabornik", "semantic_scholar_id": "1681515"},
+        {"name": "Alec Radford", "twitter": null, "semantic_scholar_id": "2064858"},
+        {"name": "John Schulman", "twitter": "johnschulman2", "semantic_scholar_id": "39518708"},
+        {"name": "Andrej Karpathy", "twitter": "karpathy", "semantic_scholar_id": "1735908"},
+        {"name": "Noam Shazeer", "twitter": null, "semantic_scholar_id": "2089524"},
+        {"name": "Wojciech Zaremba", "twitter": "wabornik", "semantic_scholar_id": "7457025"}
+      ]
+    },
+    {
+      "category": "deepmind",
+      "people": [
+        {"name": "Demis Hassabis", "twitter": "demabornik", "semantic_scholar_id": "1714528"},
+        {"name": "Shane Legg", "twitter": "ShaneLegg", "semantic_scholar_id": "2683025"},
+        {"name": "David Silver", "twitter": null, "semantic_scholar_id": "1958906"},
+        {"name": "Oriol Vinyals", "twitter": "OriolVinyalsML", "semantic_scholar_id": "1689108"},
+        {"name": "Koray Kavukcuoglu", "twitter": null, "semantic_scholar_id": "1703816"}
+      ]
+    },
+    {
+      "category": "meta_ai",
+      "people": [
+        {"name": "Yann LeCun", "twitter": "ylecun", "semantic_scholar_id": "1688882"},
+        {"name": "Joelle Pineau", "twitter": "jpineau", "semantic_scholar_id": "144138037"},
+        {"name": "Mike Lewis", "twitter": null, "semantic_scholar_id": "40544712"}
+      ]
+    },
+    {
+      "category": "google",
+      "people": [
+        {"name": "Jeff Dean", "twitter": "JeffDean", "semantic_scholar_id": "1714528"},
+        {"name": "Geoffrey Hinton", "twitter": null, "semantic_scholar_id": "1695689"},
+        {"name": "Quoc Le", "twitter": null, "semantic_scholar_id": "1760642"}
+      ]
+    },
+    {
+      "category": "academia",
+      "people": [
+        {"name": "Yoshua Bengio", "twitter": "yoshabornik", "semantic_scholar_id": "1751762"},
+        {"name": "Andrew Ng", "twitter": "AndrewYNg", "semantic_scholar_id": "1705723"},
+        {"name": "Fei-Fei Li", "twitter": "drfeifei", "semantic_scholar_id": "48004138"},
+        {"name": "Percy Liang", "twitter": "percyliang", "semantic_scholar_id": "144590225"},
+        {"name": "Christopher Manning", "twitter": "chabornik", "semantic_scholar_id": "144783904"},
+        {"name": "Pieter Abbeel", "twitter": "pabornik", "semantic_scholar_id": "2558886"},
+        {"name": "Sergey Levine", "twitter": "svlevine", "semantic_scholar_id": "1777741"},
+        {"name": "Chelsea Finn", "twitter": "chelabornik", "semantic_scholar_id": "38429488"},
+        {"name": "Jacob Steinhardt", "twitter": "jstabornik", "semantic_scholar_id": "2702318"},
+        {"name": "Dan Hendrycks", "twitter": "DanHendrycks", "semantic_scholar_id": "46269796"},
+        {"name": "Sanjeev Arora", "twitter": null, "semantic_scholar_id": "1730070"}
+      ]
+    },
+    {
+      "category": "independent_commentators",
+      "people": [
+        {"name": "Gwern Branwen", "twitter": "gwern", "semantic_scholar_id": null},
+        {"name": "Jack Soslow", "twitter": "JackSoslow", "semantic_scholar_id": null},
+        {"name": "Nathan Lebenz", "twitter": "labenz", "semantic_scholar_id": null},
+        {"name": "Zvi Mowshowitz", "twitter": "TheZvi", "semantic_scholar_id": null},
+        {"name": "Gary Marcus", "twitter": "GaryMarcus", "semantic_scholar_id": "2451070"},
+        {"name": "Eliezer Yudkowsky", "twitter": "ESYudkowsky", "semantic_scholar_id": null}
+      ]
+    }
+  ],
+  "lab_blogs": [
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/blog",
+      "rss": "https://openai.com/blog/rss.xml"
+    },
+    {
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com/research",
+      "rss": null
+    },
+    {
+      "name": "DeepMind",
+      "url": "https://deepmind.google/discover/blog/",
+      "rss": null
+    },
+    {
+      "name": "Meta AI",
+      "url": "https://ai.meta.com/blog/",
+      "rss": null
+    },
+    {
+      "name": "Google AI",
+      "url": "https://blog.google/technology/ai/",
+      "rss": null
+    }
+  ],
+  "rss_feeds": [
+    {
+      "name": "Papers With Code",
+      "url": "https://paperswithcode.com/latest",
+      "rss": "https://paperswithcode.com/rss"
+    },
+    {
+      "name": "Import AI",
+      "url": "https://importai.substack.com",
+      "rss": "https://importai.substack.com/feed"
+    },
+    {
+      "name": "The Batch (deeplearning.ai)",
+      "url": "https://www.deeplearning.ai/the-batch/",
+      "rss": null
+    },
+    {
+      "name": "ML News (Weights & Biases)",
+      "url": "https://wandb.ai/fully-connected",
+      "rss": null
+    }
+  ],
+  "arxiv_categories": [
+    "cs.AI",
+    "cs.LG",
+    "cs.CL",
+    "cs.CV",
+    "cs.NE",
+    "stat.ML"
+  ],
+  "topic_keywords": [
+    "large language model",
+    "transformer",
+    "diffusion model",
+    "reinforcement learning",
+    "RLHF",
+    "chain of thought",
+    "in-context learning",
+    "multimodal",
+    "vision language",
+    "alignment",
+    "safety",
+    "interpretability",
+    "mechanistic interpretability",
+    "scaling laws",
+    "emergent abilities",
+    "instruction tuning",
+    "constitutional AI",
+    "agents",
+    "tool use",
+    "retrieval augmented",
+    "RAG",
+    "fine-tuning",
+    "LoRA",
+    "quantization",
+    "distillation",
+    "synthetic data",
+    "reasoning",
+    "benchmark"
+  ]
+}
