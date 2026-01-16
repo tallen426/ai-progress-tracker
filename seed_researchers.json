@@ -1,86 +1,855 @@
 {
   "metadata": {
-    "description": "Seed list of AI researchers for the influence ranking system",
-    "last_updated": "2025-01-06",
-    "notes": "This is a starting point - the system should discover new researchers through citations and social graph expansion"
+    "description": "Seed list of AI researchers based on THE METIS LIST (https://metislist.com)",
+    "last_updated": "2026-01-16",
+    "source": "THE METIS LIST - The World's Top AI Researchers",
+    "notes": "This list is derived from THE METIS LIST and will be used as the basis for social graph construction"
   },
   "researchers": [
     {
       "category": "anthropic",
+      "display_name": "Anthropic",
       "people": [
-        {"name": "Dario Amodei", "twitter": "DarioAmodei", "semantic_scholar_id": null},
-        {"name": "Daniela Amodei", "twitter": null, "semantic_scholar_id": null},
-        {"name": "Chris Olah", "twitter": "ch402", "semantic_scholar_id": "2503658"},
-        {"name": "Tom Brown", "twitter": "tombbrown", "semantic_scholar_id": null},
-        {"name": "Sam McCandlish", "twitter": "sam_mccandlish", "semantic_scholar_id": null},
-        {"name": "Jared Kaplan", "twitter": "jabornik", "semantic_scholar_id": null},
-        {"name": "Jack Clark", "twitter": "jackclarkSF", "semantic_scholar_id": null},
-        {"name": "Amanda Askell", "twitter": "AmandaAskell", "semantic_scholar_id": null},
-        {"name": "Jan Leike", "twitter": "janleike", "semantic_scholar_id": null}
+        {
+          "name": "Dario Amodei",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Jared Kaplan",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Chris Olah",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Julian Schrittwieser",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Tom Brown",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Nat McAleese",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Diederik P. Kingma",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Tristan Hume",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Robert Lasenby",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Amanda Askell",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Sam McCandlish",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Jan Leike",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Ethan Perez",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Jeffrey Wu",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Nicholas Carlini",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Sholto Douglas",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "James Bradbury",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Collin Burns",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Nelson Elhage",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Tom Henighan",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Neil Houlsby",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        },
+        {
+          "name": "Trenton Bricken",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Anthropic"
+        }
       ]
     },
     {
       "category": "openai",
+      "display_name": "OpenAI",
       "people": [
-        {"name": "Ilya Sutskever", "twitter": "iabornik", "semantic_scholar_id": "1681515"},
-        {"name": "Alec Radford", "twitter": null, "semantic_scholar_id": "2064858"},
-        {"name": "John Schulman", "twitter": "johnschulman2", "semantic_scholar_id": "39518708"},
-        {"name": "Andrej Karpathy", "twitter": "karpathy", "semantic_scholar_id": "1735908"},
-        {"name": "Noam Shazeer", "twitter": null, "semantic_scholar_id": "2089524"},
-        {"name": "Wojciech Zaremba", "twitter": "wabornik", "semantic_scholar_id": "7457025"}
+        {
+          "name": "Mark Chen",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Jakub Pachocki",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Noam Brown",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Jerry Tworek",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Wenda Zhou",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Alexander Kolesnikov",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Nick Ryder",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Lukasz Kaiser",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Alexander Wei",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Hunter Lightman",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Prafulla Dhariwal",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Dan Selsam",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Yang Song",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Long Ouyang",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Eric Mitchell",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "GB Parascondolo",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Leo Gao",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Jonathan Gordon",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Sandhini Agarwal",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Wojciech Zaremba",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Christopher Hesse",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Max Schwarzer",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "Dan Roberts",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        },
+        {
+          "name": "DJ Strouse",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "OpenAI"
+        }
       ]
     },
     {
-      "category": "deepmind",
+      "category": "google_deepmind",
+      "display_name": "Google DeepMind",
       "people": [
-        {"name": "Demis Hassabis", "twitter": "demabornik", "semantic_scholar_id": "1714528"},
-        {"name": "Shane Legg", "twitter": "ShaneLegg", "semantic_scholar_id": "2683025"},
-        {"name": "David Silver", "twitter": null, "semantic_scholar_id": "1958906"},
-        {"name": "Oriol Vinyals", "twitter": "OriolVinyalsML", "semantic_scholar_id": "1689108"},
-        {"name": "Koray Kavukcuoglu", "twitter": null, "semantic_scholar_id": "1703816"}
-      ]
-    },
-    {
-      "category": "meta_ai",
-      "people": [
-        {"name": "Yann LeCun", "twitter": "ylecun", "semantic_scholar_id": "1688882"},
-        {"name": "Joelle Pineau", "twitter": "jpineau", "semantic_scholar_id": "144138037"},
-        {"name": "Mike Lewis", "twitter": null, "semantic_scholar_id": "40544712"}
+        {
+          "name": "Noam Shazeer",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        },
+        {
+          "name": "Demis Hassabis",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        },
+        {
+          "name": "Shane Legg",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        },
+        {
+          "name": "Jeff Dean",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        },
+        {
+          "name": "David Silver",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        },
+        {
+          "name": "Sebastian Borgeaud",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        },
+        {
+          "name": "Timothy P. Lillicrap",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        },
+        {
+          "name": "Mostafa Dehghani",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        },
+        {
+          "name": "Jonas Adler",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        },
+        {
+          "name": "Yi Tay",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        },
+        {
+          "name": "Rahul Arya",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        },
+        {
+          "name": "Xuezhi Wang",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        },
+        {
+          "name": "Alex Graves",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        },
+        {
+          "name": "Ian Goodfellow",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        },
+        {
+          "name": "Jon Barron",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        },
+        {
+          "name": "Raphael K\u00f6ster",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        },
+        {
+          "name": "Neel Nanda",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        },
+        {
+          "name": "Steven Hansen",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        },
+        {
+          "name": "Koray Kavukcuoglu",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google DeepMind"
+        }
       ]
     },
     {
       "category": "google",
+      "display_name": "Google",
       "people": [
-        {"name": "Jeff Dean", "twitter": "JeffDean", "semantic_scholar_id": "1714528"},
-        {"name": "Geoffrey Hinton", "twitter": null, "semantic_scholar_id": "1695689"},
-        {"name": "Quoc Le", "twitter": null, "semantic_scholar_id": "1760642"}
+        {
+          "name": "Quoc V. Le",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google"
+        },
+        {
+          "name": "Kai Chen",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google"
+        },
+        {
+          "name": "Jean Pouget-Abadie",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Google"
+        }
+      ]
+    },
+    {
+      "category": "meta",
+      "display_name": "Meta / FAIR",
+      "people": [
+        {
+          "name": "Shengjia Zhao",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Meta"
+        },
+        {
+          "name": "Lucas Beyer",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Meta"
+        },
+        {
+          "name": "Hongyu Ren",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Meta"
+        },
+        {
+          "name": "Hyung Won Chung",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Meta"
+        },
+        {
+          "name": "Jack Rae",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Meta"
+        },
+        {
+          "name": "Jiahui Yu",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Meta"
+        },
+        {
+          "name": "Jason Wei",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Meta"
+        },
+        {
+          "name": "Piotr Dollar",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "FAIR"
+        },
+        {
+          "name": "Shuchao Bi",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Meta"
+        }
+      ]
+    },
+    {
+      "category": "xai",
+      "display_name": "xAI",
+      "people": [
+        {
+          "name": "Igor Babuschkin",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "xAI"
+        },
+        {
+          "name": "Jimmy Ba",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "xAI"
+        },
+        {
+          "name": "Eric Zelikman",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "xAI"
+        }
+      ]
+    },
+    {
+      "category": "deepseek",
+      "display_name": "DeepSeek",
+      "people": [
+        {
+          "name": "Deli Chen",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "DeepSeek"
+        },
+        {
+          "name": "Zhihong Shao",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "DeepSeek"
+        }
+      ]
+    },
+    {
+      "category": "thinking_machines",
+      "display_name": "Thinking Machines",
+      "people": [
+        {
+          "name": "John Schulman",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Thinking Machines"
+        },
+        {
+          "name": "Alec Radford",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Thinking Machines"
+        },
+        {
+          "name": "Andrew Tulloch",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Thinking Machines"
+        },
+        {
+          "name": "Horace He",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Thinking Machines"
+        },
+        {
+          "name": "Alexander Kirillov",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Thinking Machines"
+        },
+        {
+          "name": "Lilian Weng",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Thinking Machines"
+        },
+        {
+          "name": "Barret Zoph",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Thinking Machines"
+        },
+        {
+          "name": "Naman Goyal",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Thinking Machines"
+        },
+        {
+          "name": "Rowan Zellers",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Thinking Machines"
+        },
+        {
+          "name": "Luke Metz",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Thinking Machines"
+        },
+        {
+          "name": "Devendra Singh Chaplot",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Thinking Machines"
+        },
+        {
+          "name": "Stephen Roller",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Thinking Machines"
+        }
+      ]
+    },
+    {
+      "category": "ssi",
+      "display_name": "SSI",
+      "people": [
+        {
+          "name": "Ilya Sutskever",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "SSI"
+        },
+        {
+          "name": "Yair Carmon",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "SSI"
+        }
+      ]
+    },
+    {
+      "category": "cohere",
+      "display_name": "Cohere",
+      "people": [
+        {
+          "name": "Aidan Gomez",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Cohere"
+        }
+      ]
+    },
+    {
+      "category": "together_ai",
+      "display_name": "Together AI",
+      "people": [
+        {
+          "name": "Tri Dao",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Together.AI"
+        },
+        {
+          "name": "Percy Liang",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Together AI"
+        }
+      ]
+    },
+    {
+      "category": "ai_safety",
+      "display_name": "AI Safety Organizations",
+      "people": [
+        {
+          "name": "Paul Christiano",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "US AI Safety Institute"
+        },
+        {
+          "name": "Dan Hendrycks",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "CAIS"
+        },
+        {
+          "name": "Ryan Greenblatt",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Redwood Research"
+        },
+        {
+          "name": "Jacob Hilton",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Alignment Research Center"
+        }
       ]
     },
     {
       "category": "academia",
+      "display_name": "Academia",
       "people": [
-        {"name": "Yoshua Bengio", "twitter": "yoshabornik", "semantic_scholar_id": "1751762"},
-        {"name": "Andrew Ng", "twitter": "AndrewYNg", "semantic_scholar_id": "1705723"},
-        {"name": "Fei-Fei Li", "twitter": "drfeifei", "semantic_scholar_id": "48004138"},
-        {"name": "Percy Liang", "twitter": "percyliang", "semantic_scholar_id": "144590225"},
-        {"name": "Christopher Manning", "twitter": "chabornik", "semantic_scholar_id": "144783904"},
-        {"name": "Pieter Abbeel", "twitter": "pabornik", "semantic_scholar_id": "2558886"},
-        {"name": "Sergey Levine", "twitter": "svlevine", "semantic_scholar_id": "1777741"},
-        {"name": "Chelsea Finn", "twitter": "chelabornik", "semantic_scholar_id": "38429488"},
-        {"name": "Jacob Steinhardt", "twitter": "jstabornik", "semantic_scholar_id": "2702318"},
-        {"name": "Dan Hendrycks", "twitter": "DanHendrycks", "semantic_scholar_id": "46269796"},
-        {"name": "Sanjeev Arora", "twitter": null, "semantic_scholar_id": "1730070"}
+        {
+          "name": "Geoffrey Hinton",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "University of Toronto"
+        },
+        {
+          "name": "Sergey Levine",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "University of California"
+        },
+        {
+          "name": "Pieter Abbeel",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "University of California"
+        },
+        {
+          "name": "Jurgen Schmidhuber",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Technical University of Munich"
+        },
+        {
+          "name": "Zico Kolter",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Carnegie Mellon University"
+        },
+        {
+          "name": "Christopher Re",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Stanford University"
+        },
+        {
+          "name": "Kaiming He",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "MIT"
+        }
       ]
     },
     {
-      "category": "independent_commentators",
+      "category": "startups",
+      "display_name": "AI Startups",
       "people": [
-        {"name": "Gwern Branwen", "twitter": "gwern", "semantic_scholar_id": null},
-        {"name": "Jack Soslow", "twitter": "JackSoslow", "semantic_scholar_id": null},
-        {"name": "Nathan Lebenz", "twitter": "labenz", "semantic_scholar_id": null},
-        {"name": "Zvi Mowshowitz", "twitter": "TheZvi", "semantic_scholar_id": null},
-        {"name": "Gary Marcus", "twitter": "GaryMarcus", "semantic_scholar_id": "2451070"},
-        {"name": "Eliezer Yudkowsky", "twitter": "ESYudkowsky", "semantic_scholar_id": null}
+        {
+          "name": "Andrej Karpathy",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Eureka Labs"
+        },
+        {
+          "name": "Chelsea Finn",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Physical Intelligence"
+        },
+        {
+          "name": "Yoshua Bengio",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "LawZero"
+        },
+        {
+          "name": "Fei-Fei Li",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "World Labs"
+        },
+        {
+          "name": "Albert Gu",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Cartesia AI"
+        },
+        {
+          "name": "Robin Rombach",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Black Forest Labs"
+        },
+        {
+          "name": "Sami Jaghouar",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Prime Intellect"
+        },
+        {
+          "name": "Jacob Steinhardt",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Transluce"
+        },
+        {
+          "name": "Christian Szegedy",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Morph Labs"
+        },
+        {
+          "name": "Shaoqing Ren",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "NIO"
+        },
+        {
+          "name": "Will Brown",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Prime Intellect"
+        },
+        {
+          "name": "Llion Jones",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Sakana AI"
+        },
+        {
+          "name": "Jianlin Su",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Kimi"
+        },
+        {
+          "name": "Sherjil Ozair",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "General Agents"
+        },
+        {
+          "name": "Alexey Dosovitskiy",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Inceptive"
+        },
+        {
+          "name": "Edward J. Hu",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "Stealth"
+        },
+        {
+          "name": "Francois Chollet",
+          "twitter": null,
+          "semantic_scholar_id": null,
+          "company": "NDEA"
+        }
       ]
     }
   ],
